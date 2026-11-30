@@ -24,8 +24,8 @@ if "%REEMO_KEY%"=="" (
 set "NATIVE_SYSTEM32=%SystemRoot%\System32"
 set "POWERSHELL_EXE=%NATIVE_SYSTEM32%\WindowsPowerShell\v1.0\powershell.exe"
 set "CURL_EXE=%NATIVE_SYSTEM32%\curl.exe"
-set "REEMO_URL=https://download.reemo.io/reemo.setup.amd64.exe"
-set "REEMO_INSTALLER=%TEMP%\reemo.setup.amd64.exe"
+set "REEMO_URL=https://download.reemo.io/reemo.setup.x64.exe"
+set "REEMO_INSTALLER=%TEMP%\reemo.setup.x64.exe"
 set "REEMO_PROGRAMFILES=%ProgramFiles%"
 set "REEMO_CONFIG=%REEMO_PROGRAMFILES%\Reemo\service\reemo.ini"
 
