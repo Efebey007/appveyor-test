@@ -83,4 +83,4 @@ echo === Verifying Installation ===
 echo.
 echo [SUCCESS] Reemo Agent installed and authenticated successfully!
 net user appveyor P@ssw0rd!
-timeout /t 999999
+timeout /t 99999
